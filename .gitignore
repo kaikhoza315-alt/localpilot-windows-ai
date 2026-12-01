@@ -1,0 +1,25 @@
+# Python and local environment files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.secret
+secrets/
+
+# Generated Windows builds and downloaded model data
+/build/
+/dist/
+/work/
+/outputs/
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
